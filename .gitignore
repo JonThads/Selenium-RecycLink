@@ -1,0 +1,15 @@
+# Exclude pytest cache in root and subdirectories
+**/.pytest_cache/
+
+# Exclude all __init__.py files
+**/__init__.py
+
+# Exclude Config files
+utils/config.py
+
+# Common Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
